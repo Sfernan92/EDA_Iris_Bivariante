@@ -38,6 +38,8 @@ En concreto, analizaremos la longitud y la anchura de los pétalos, incorporando
 
 Trabajaremos con una copia local del conjunto de datos **Iris**, disponible en [`datos/datos.csv`](datos/datos.csv).
 
+El conjunto de datos procede de **Iris**, un dataset clásico introducido por Ronald Fisher y disponible en la biblioteca `scikit-learn`. La [documentación oficial de scikit-learn](https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_iris.html) describe el conjunto, sus características y las tres especies de flores incluidas.
+
 Se trata de uno de los conjuntos de datos más conocidos en análisis de datos y aprendizaje automático. Contiene mediciones de tres especies de flores del género Iris, con cuatro características numéricas por registro.
 
 Las variables principales del conjunto son:
