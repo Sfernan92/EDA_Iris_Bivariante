@@ -7,7 +7,7 @@ Un proyecto de análisis de datos centrado en el conjunto de datos **Iris**, cuy
 A través de la manipulación de datos y la visualización, exploraremos cómo se relacionan ambas características y qué patrones aparecen al diferenciar las tres especies de flores.
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Estado-En%20desarrollo-blue" alt="Estado: en desarrollo">
+  <img src="https://img.shields.io/badge/Estado-Completado-green" alt="Estado: Completado">
   <img src="https://img.shields.io/badge/An%C3%A1lisis-EDA%20Bivariante-orange" alt="Análisis: EDA bivariante">
   <img src="https://img.shields.io/badge/Datos-Iris%20Dataset-purple" alt="Datos: Iris Dataset">
   <img src="https://img.shields.io/badge/Python-Pandas%20%7C%20Matplotlib-blue" alt="Tecnologías: Python, Pandas y Matplotlib">
