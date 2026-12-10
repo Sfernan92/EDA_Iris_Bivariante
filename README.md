@@ -149,9 +149,11 @@ El reto contempla los siguientes criterios de evaluación:
 
 ## 📌 Estado
 
-<kbd>🟢 En desarrollo y actualización continua</kbd>
+<kbd>🟢 Completado</kbd>
 
-🚧 **Trabajo en progreso:** iré completando ambos archivos a medida que avance. Una vez terminado el proyecto, podrás consultarlos como ejemplo de una posible solución y compararlos con tu propio análisis. Puede haber otras formas válidas de resolver el reto.
+✅ **Proyecto terminado.** El [notebook de análisis](challenge.ipynb) y el [informe de entrega](INFORME.md) recogen el EDA completo, desde la preparación de los datos hasta la recomendación para el vivero. También puedes leer el [resumen de conclusiones](CONCLUSION.md).
+
+🌱 Si quieres resolver el reto por tu cuenta, empieza en la carpeta [Hazlo TÚ](Hazlo%20T%C3%9A) y consulta mi análisis cuando quieras comparar tus resultados. Hay varias formas válidas de resolver el reto si las conclusiones se apoyan en los datos.
 
 Recuerda que puede haber otras formas válidas de resolver el reto y de interpretar los resultados, siempre que estén correctamente justificadas.
 
